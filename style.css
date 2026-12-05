@@ -407,6 +407,16 @@ section {
 
 .project-gallery-two img { height: 420px; }
 
+.project-gallery-wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-gallery.project-gallery-wide img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
 .project-tags {
     display: flex;
     gap: 0.5rem;
